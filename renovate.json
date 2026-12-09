@@ -1,4 +1,21 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>canoypa/renovate-config"]
+  "extends": ["github>canoypa/renovate-config", "group:pnpm"],
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["patch", "digest"],
+      "groupName": "patch and digest updates",
+      "automerge": true
+    },
+    {
+      "matchManagers": ["npm"],
+      "matchUpdateTypes": ["minor"],
+      "groupName": "minor dependencies"
+    },
+    {
+      "matchDepNames": ["node", "@types/node"],
+      "matchUpdateTypes": ["major"],
+      "groupName": "node major"
+    }
+  ]
 }
