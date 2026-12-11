@@ -27,8 +27,8 @@ importers:
         specifier: ^8.0.0
         version: 8.0.4
       jotai:
-        specifier: ^2.6.0
-        version: 2.19.1(@babel/core@7.29.17)(@babel/template@7.29.17)(@types/react@19.2.14)(react@19.2.5)
+        specifier: ^3.0.0
+        version: 3.1.0(@types/react@19.2.14)(react@19.2.5)
       react:
         specifier: ^19.2.5
         version: 19.2.5
@@ -1613,19 +1613,13 @@ packages:
     resolution: {integrity: sha512-KWYVV1c4i+jbMpaBC+U++4Va0cp8OisU185o73T1vo99hqi7w8tSJfUXYswwqqrjzwxa6KpRK54WhPvwf5w6PQ==}
     engines: {node: '>= 10.13.0'}
 
-  jotai@2.19.1:
-    resolution: {integrity: sha512-sqm9lVZiqBHZH8aSRk32DSiZDHY3yUIlulXYn9GQj7/LvoUdYXSMti7ZPJGo+6zjzKFt5a25k/I6iBCi43PJcw==}
-    engines: {node: '>=12.20.0'}
+  jotai@3.1.0:
+    resolution: {integrity: sha512-WF8XycAynX1HqDuJuyG8RVqN/oXhXB6ZAbBXkvFt32zlpdlUMZT7I2jRbDqCOP42QCYmuBUiCfpWGl39o1sTfg==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
-      '@babel/core': '>=7.0.0'
-      '@babel/template': '>=7.0.0'
-      '@types/react': '>=17.0.0'
-      react: '>=17.0.0'
+      '@types/react': '>=18.0.0'
+      react: '>=18.0.0'
     peerDependenciesMeta:
-      '@babel/core':
-        optional: true
-      '@babel/template':
-        optional: true
       '@types/react':
         optional: true
       react:
@@ -4136,10 +4130,8 @@ snapshots:
       merge-stream: 2.0.0
       supports-color: 7.2.0
 
-  jotai@2.19.1(@babel/core@7.29.17)(@babel/template@7.29.17)(@types/react@19.2.14)(react@19.2.5):
+  jotai@3.1.0(@types/react@19.2.14)(react@19.2.5):
     optionalDependencies:
-      '@babel/core': 7.29.17
-      '@babel/template': 7.29.17
       '@types/react': 19.2.14
       react: 19.2.5
 
